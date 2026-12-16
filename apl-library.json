@@ -1,0 +1,20 @@
+{
+  "name": "immunum",
+  "package": "immunum",
+  "version": "1.0.0",
+  "title": "مكتبة immunum للغة APL",
+  "description": "مكتبة immunum للغة APL. كلمات عربية للغة APL تلف حزمة immunum.",
+  "entry": "immunum_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "immunum"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "immunum"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-immunum"
+}
