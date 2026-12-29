@@ -1,3 +1,5 @@
+Last updated: 2026-12-16
+
 # مكتبة immunum للغة APL
 
 مكتبة immunum للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `immunum`.
